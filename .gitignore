@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.env
+.env.*
+
+.venv/
+venv/
+
+output/
+analysis_data/
+**/analysis_data/
+
+node_modules/

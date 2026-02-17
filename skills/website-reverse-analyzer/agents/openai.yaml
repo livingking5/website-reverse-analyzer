@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Reverse Analyzer"
+  short_description: "Analyze website frontend stack and APIs quickly"
+  default_prompt: "Use $website-reverse-analyzer to run a frontend reverse analysis for a target URL and return tech stack, APIs, and report paths."
